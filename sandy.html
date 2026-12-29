@@ -98,14 +98,16 @@
             padding: 4px;
             background: linear-gradient(135deg, rgba(229, 197, 130, 0.8), rgba(200, 169, 107, 0.2), rgba(229, 197, 130, 0.8));
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+             overflow: hidden;
         }
 
         .foto {
             width: 100%;
+            height: 100%;
             aspect-ratio: 4 / 3;
             max-height: 320px;
             object-fit: cover;
-            object-position: center;
+            object-position: center 20%;
             border-radius: 15px;
             display: block;
             transition: transform 0.5s ease;
@@ -273,7 +275,7 @@
 
         <div class="marco-foto">
             <img
-                src="img/WhatsApp Image 2026-12-20 at 22.22.35.jpeg"
+                src="img/17e58bcc-5c4d-4601-8e82-e790d7b5270c.webp"
                 alt="Un recuerdo especial"
                 class="foto"
             >
@@ -281,17 +283,33 @@
 
         <h2>¡Gracias por este año!</h2>
 
-        <div class="mensaje">
-            <p>
-                Que este nuevo año llegue lleno de salud, alegrías, sueños cumplidos y muchas oportunidades.
-            </p>
-            <p>
-                Gracias por las risas, los momentos compartidos y por formar parte de este año.
-            </p>
-            <p>
-                Que nunca falten motivos para sonreír y personas especiales con quienes compartirlos.
-            </p>
-        </div>
+     <div class="mensaje">
+    <p>
+        Sandy, quiero que sepas que aprecio muchísimo tu amistad
+        y que hay muchas cosas que tengo que agradecerte.
+        Valoro mucho el apoyo, la confianza y las oportunidades
+        que me has brindado. Sin duda, eres una persona a la que
+        le tengo un gran cariño y respeto.
+    </p>
+    <p>
+        Sé que a veces te saco canas verdes con mis berrinches,
+        ocurrencias y una que otra travesura. Jajaja.
+        Pero también quiero que sepas que admiro mucho tu paciencia,
+        tu forma de ser y esa capacidad que tienes para aguantarme
+        sin terminar enojándote conmigo.
+    </p>
+    <p>
+        Gracias por tu amistad, por los consejos, por los momentos
+        compartidos y por todo lo que me has enseñado. Espero que
+        nunca dudes del aprecio que te tengo y de lo mucho que
+        valoro tenerte en mi vida.
+    </p>
+    <p>
+        Te deseo un año lleno de salud, felicidad, éxitos y muchas
+        cosas bonitas. ¡Y que tengas todavía más paciencia para
+        seguir soportando mis ocurrencias! Jajaja.
+    </p>
+</div>
 
         <!-- BOTÓN DE MÚSICA -->
         <button
@@ -307,7 +325,7 @@
         </button>
 
         <!-- ARCHIVO DE AUDIO -->
-        <audio id="musica" src="music/Tears For Fears - Everybody Wants To Rule The World - Rewind Music Group.mp3" preload="none"></audio>
+        <audio id="musica" src="music/Coldplay - A Sky Full of Stars (Traducida al Español) - m a n i a c..mp3" preload="none"></audio>
 
         <p class="estado-musica" id="estadoMusica" aria-live="polite"></p>
 
